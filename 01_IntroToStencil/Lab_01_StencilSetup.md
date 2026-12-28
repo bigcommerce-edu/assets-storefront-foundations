@@ -5,7 +5,7 @@
 To successfully complete this tutorial, you will need the following:
 
 * A BigCommerce store admin user with the "Create store-level API accounts" permission
-* Node.js 20 or later ([nvm](https://github.com/nvm-sh/nvm) recommended)
+* Node.js 24 or later ([nvm](https://github.com/nvm-sh/nvm) recommended)
 * The [Git](https://git-scm.com/) CLI
 * A command-line interface on your local machine
 
@@ -45,9 +45,9 @@ This step only needs to be performed once for a specific version of Node.js.
 npm install -g @bigcommerce/stencil-cli
 ```
 
-Remember to make sure you have Node.js 20 or later running before installing the package. If you're using Node Version Manager:
+Remember to make sure you have Node.js 24 or later running before installing the package. If you're using Node Version Manager:
 
-`nvm use 20`
+`nvm use 24`
 
 The command will install the _stencil-cli_ package globally. This will allow you to use it in multiple Stencil theme projects using the same version of Node.js.
 
